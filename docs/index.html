@@ -161,32 +161,6 @@
       margin-top: 0.9rem;
     }
 
-    /* Índice em lista (como referência didática da disciplina) */
-    .index-list {
-      list-style: none;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 0.7rem;
-    }
-
-    .index-list a {
-      display: block;
-      background: var(--soft-blue);
-      color: var(--navy);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      padding: 0.7rem 1rem;
-      border-radius: 8px;
-      border-left: 4px solid var(--navy);
-      transition: transform 0.15s ease, background 0.15s ease;
-    }
-
-    .index-list a:hover {
-      background: #e1eaf7;
-      transform: translateX(3px);
-    }
-
     /* Membros */
     .members-grid {
       display: grid;
@@ -451,16 +425,6 @@
   </nav>
 
   <main>
-    <section class="card" id="indice">
-      <h2>Índice</h2>
-      <ul class="index-list">
-        <li><a href="#membros">1. Membros do Grupo L</a></li>
-        <li><a href="#descricao">2. Descrição Informal</a></li>
-        <li><a href="#valor">3. Análise do Valor Entregue</a></li>
-        <li><a href="#links">4. Artefatos e Links</a></li>
-      </ul>
-    </section>
-
     <section class="card" id="membros">
       <h2>Membros do Grupo L</h2>
       <ul class="members-grid">
